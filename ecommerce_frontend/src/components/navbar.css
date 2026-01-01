@@ -1,0 +1,160 @@
+
+/* NAVBAR CONTAINER */
+.navbar {
+  background: linear-gradient(90deg, #facc15, #fde047);
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* BRAND */
+.brand a {
+  font-size: 24px;
+  font-weight: 800;
+  color: #1f2933;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+/* LINKS */
+.nav-links a {
+  margin-left: 20px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #1f2933;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #92400e;
+}
+
+/* REGISTER BUTTON */
+.register-btn {
+  background: #1f2933;
+  color: #fde047 !important;
+  padding: 6px 12px;
+  border-radius: 6px;
+  margin-left: 22px;
+}
+
+.register-btn:hover {
+  background: #111827;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-links a {
+    margin-left: 12px;
+    font-size: 14px;
+  }
+}
+
+
+.username {
+  margin-left: 16px;
+  font-weight: 600;
+  color: #92400e;
+}
+
+.logout-btn {
+  margin-left: 18px;
+  background: #ef4444;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.logout-btn:hover {
+  background: #dc2626;
+}
+
+/* Navbar */
+.navbar {
+  background: #facc15;
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 24px;
+  align-items: center;
+}
+
+/* Brand */
+.brand a {
+  font-size: 24px;
+  font-weight: bold;
+  color: #78350f;
+}
+
+/* Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-links a {
+  font-weight: 500;
+  color: #78350f;
+}
+
+/* Profile */
+.profile {
+  position: relative;
+  cursor: pointer;
+}
+
+.profile-img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+/* Dropdown */
+.dropdown {
+  position: absolute;
+  right: 0;
+  top: 45px;
+  background: #fff;
+  width: 160px;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  z-index: 100;
+}
+
+.dropdown a,
+.dropdown button,
+.dropdown-user {
+  display: block;
+  padding: 10px 14px;
+  font-size: 14px;
+  color: #111;
+}
+
+.dropdown a:hover,
+.dropdown button:hover {
+  background: #fef3c7;
+}
+
+.dropdown button {
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.dropdown-user {
+  font-weight: 600;
+  background: #facc15;
+  color: #000;
+}
